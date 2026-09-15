@@ -1,5 +1,5 @@
 # 💫 About Me:
-Computer Science Engineer <br>Aspiring Data Analyst <br>Currently mastering Python, SQL, Excel & Power BI <br>Open to internships and full-time opportunities
+Computer Science Engineer <br>Aspiring Data Analyst <br>Currently mastering Python, SQL, Excel & Power BI <br>Open to full-time opportunities
 
 
 ## 🌐 Socials:
